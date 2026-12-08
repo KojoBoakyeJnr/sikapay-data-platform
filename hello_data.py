@@ -1,5 +1,5 @@
 print("Hello, Sikapay data")
 print("Now I own the kitchen")
 print("Be all you can be my brother")
-print("Author is Big Samuel Boakye")
+print("Author is Big Samuel Kojo Boakye")
  
