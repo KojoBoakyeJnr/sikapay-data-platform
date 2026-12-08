@@ -1,3 +1,3 @@
 print("Hello, Sikapay data")
 print("Now I own the kitchen")
-print("Be all you can be")
+print("Be all you can be my brother")
