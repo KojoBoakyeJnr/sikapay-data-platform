@@ -1,4 +1,4 @@
-print("Hello, Sikapay data science project")
+print("Hello, Sikapay data engineering project")
 print("Now I own the kitchen")
 print("Be all you can be my brother")
 print("Author is Big Samuel Kojo Boakye")
